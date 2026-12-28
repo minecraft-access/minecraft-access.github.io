@@ -6,6 +6,8 @@ disableKinds:
   - rss
 
 security:
+  allowContent:
+    - "! ^text/org$"
   funcs:
     getenv:
       - ^GITHUB_REPOSITORY$

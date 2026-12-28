@@ -39,7 +39,7 @@ This mod is gradually adding new features, but it's highly unlikely that Minecra
 
 Second, Minecraft, although it has a large number of players, is not easy to get started with.
 You'll need to learn a lot of new concepts and knowledge to play it.
-You can find some good tutorials in [this page]("https://docs.mcaccess.org/good-resources#tutorial-resources").
+You can find some good tutorials in [this page](https://docs.mcaccess.org/good-resources#tutorial-resources).
 
 So if you haven't bought the game yet and know little about Minecraft, think again before paying.
 
