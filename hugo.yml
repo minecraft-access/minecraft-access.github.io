@@ -1,4 +1,4 @@
-languageCode: en
+locale: en
 title: "Minecraft Access"
 disableKinds:
   - taxonomy
